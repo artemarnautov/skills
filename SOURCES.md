@@ -78,3 +78,53 @@
 | /review-pr и 6 агентов ревью | .claude/commands, .claude/agents | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/plugins/pr-review-toolkit) | d9e78ca | Apache-2.0 |
 | Playwright MCP | .mcp.json | конфигурация как в [external_plugins/playwright](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/external_plugins/playwright) | d9e78ca | Apache-2.0 (@playwright/mcp — Microsoft) |
 | sharp-edges | skills-library/9-security | [trailofbits/skills](https://github.com/trailofbits/skills/tree/149d7b2/plugins/sharp-edges) | 149d7b2 | CC-BY-SA-4.0 (без изменений) |
+
+## Добавлено через find-skills (01.12.2026)
+
+Поиск: `npx skills find` (vercel-labs/skills 1.9.1) по 40 запросам; отбор по установкам, звёздам, аудитам skills.sh и чтению кода. Отброшены: autonnel (130 тыс. установок при 8 звёздах), deanpeters/product-manager-skills (лицензия CC BY-NC-SA — только некоммерческое использование).
+
+| скилл | где лежит | репозиторий | коммит | лицензия |
+|---|---|---|---|---|
+| marketplace-liquidity-take-rates | .claude/skills (всегда) | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/marketplace-liquidity-take-rates) | 13598cc | MIT |
+| lead-scoring | .claude/skills (всегда) | [mbfinotti/revops-skills](https://github.com/mbfinotti/revops-skills/tree/12fd9f5/skills/lead-scoring) | 12fd9f5 | MIT |
+| ad-attribution-gap | .claude/skills (всегда) | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/ad-attribution-gap) | ab1eb51 | MIT |
+| create-prd | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-execution/skills/create-prd) | 9af7bfd | MIT |
+| north-star-metric | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-marketing-growth/skills/north-star-metric) | 9af7bfd | MIT |
+| metrics-dashboard | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-discovery/skills/metrics-dashboard) | 9af7bfd | MIT |
+| user-personas | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-market-research/skills/user-personas) | 9af7bfd | MIT |
+| customer-journey-map | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-market-research/skills/customer-journey-map) | 9af7bfd | MIT |
+| growth-loops | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-go-to-market/skills/growth-loops) | 9af7bfd | MIT |
+| cohort-analysis | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-data-analytics/skills/cohort-analysis) | 9af7bfd | MIT |
+| job-stories | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-execution/skills/job-stories) | 9af7bfd | MIT |
+| test-scenarios | skills-library/10-product | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-execution/skills/test-scenarios) | 9af7bfd | MIT |
+| marketplace-fundamentals | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/marketplace-fundamentals) | 13598cc | MIT |
+| supply-demand-balance | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/supply-demand-balance) | 13598cc | MIT |
+| user-onboarding-activation | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/user-onboarding-activation) | 13598cc | MIT |
+| retention-engagement | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/retention-engagement) | 13598cc | MIT |
+| defining-icp | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/defining-icp) | 13598cc | MIT |
+| measuring-pmf | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/measuring-pmf) | 13598cc | MIT |
+| writing-prds | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/writing-prds) | 13598cc | MIT |
+| growth-model | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/growth-model) | 13598cc | MIT |
+| acquisition-channels | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/acquisition-channels) | 13598cc | MIT |
+| referrals-word-of-mouth | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/referrals-word-of-mouth) | 13598cc | MIT |
+| ai-native-ux | skills-library/10-product | [refoundai/lenny-skills](https://github.com/refoundai/lenny-skills/tree/13598cc/skills/ai-native-ux) | 13598cc | MIT |
+| cold-start-problem | skills-library/10-product | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/cold-start-problem) | 436074a | MIT |
+| ad-conversion-tracking | skills-library/11-traffic | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/ad-conversion-tracking) | ab1eb51 | MIT |
+| cac-roas-benchmark | skills-library/11-traffic | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/cac-roas-benchmark) | ab1eb51 | MIT |
+| ugc-ad-scripts | skills-library/11-traffic | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/ugc-ad-scripts) | ab1eb51 | MIT |
+| ad-creative-brief | skills-library/11-traffic | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/ad-creative-brief) | ab1eb51 | MIT |
+| paid-landing-page-audit | skills-library/11-traffic | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/paid-landing-page-audit) | ab1eb51 | MIT |
+| ad-audience-targeting | skills-library/11-traffic | [mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills/tree/ab1eb51/skills/ad-audience-targeting) | ab1eb51 | MIT |
+| lead-routing | skills-library/11-traffic | [mbfinotti/revops-skills](https://github.com/mbfinotti/revops-skills/tree/12fd9f5/skills/lead-routing) | 12fd9f5 | MIT |
+| revenue-kpi-framework | skills-library/11-traffic | [mbfinotti/revops-skills](https://github.com/mbfinotti/revops-skills/tree/12fd9f5/skills/revenue-kpi-framework) | 12fd9f5 | MIT |
+| partner-tiering | skills-library/11-traffic | [mbfinotti/partnerships-skills](https://github.com/mbfinotti/partnerships-skills/tree/5764ab1/skills/partner-tiering) | 5764ab1 | MIT |
+| referral-incentive-design | skills-library/11-traffic | [mbfinotti/partnerships-skills](https://github.com/mbfinotti/partnerships-skills/tree/5764ab1/skills/referral-incentive-design) | 5764ab1 | MIT |
+| influencer-campaign-brief | skills-library/11-traffic | [mbfinotti/partnerships-skills](https://github.com/mbfinotti/partnerships-skills/tree/5764ab1/skills/influencer-campaign-brief) | 5764ab1 | MIT |
+| influencer-discovery-brief | skills-library/11-traffic | [mbfinotti/partnerships-skills](https://github.com/mbfinotti/partnerships-skills/tree/5764ab1/skills/influencer-discovery-brief) | 5764ab1 | MIT |
+| partner-economics | skills-library/11-traffic | [mbfinotti/partnerships-skills](https://github.com/mbfinotti/partnerships-skills/tree/5764ab1/skills/partner-economics) | 5764ab1 | MIT |
+| attribution-setup | skills-library/11-traffic | [appeeky/aso-skills](https://github.com/appeeky/aso-skills/tree/0be5b8d/plugin/skills/attribution-setup) | 0be5b8d | MIT |
+| web-to-app-funnel | skills-library/11-traffic | [appeeky/aso-skills](https://github.com/appeeky/aso-skills/tree/0be5b8d/plugin/skills/web-to-app-funnel) | 0be5b8d | MIT |
+| creator-ugc-marketing | skills-library/11-traffic | [appeeky/aso-skills](https://github.com/appeeky/aso-skills/tree/0be5b8d/plugin/skills/creator-ugc-marketing) | 0be5b8d | MIT |
+| i18n-expert | skills-library/12-i18n | [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills/tree/386fe2a/i18n-expert) | 386fe2a | MIT |
+| build-dashboard | skills-library/5-dashboards | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/tree/0f94653/data/skills/build-dashboard) | 0f94653 | Apache-2.0 |
+| data-visualization | skills-library/5-dashboards | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/tree/0f94653/data/skills/data-visualization) | 0f94653 | Apache-2.0 |
