@@ -128,3 +128,43 @@
 | i18n-expert | skills-library/12-i18n | [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills/tree/386fe2a/i18n-expert) | 386fe2a | MIT |
 | build-dashboard | skills-library/5-dashboards | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/tree/0f94653/data/skills/build-dashboard) | 0f94653 | Apache-2.0 |
 | data-visualization | skills-library/5-dashboards | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/tree/0f94653/data/skills/data-visualization) | 0f94653 | Apache-2.0 |
+
+## 13-research-ideas — ресерч и генерация идей (добавлено 01.12.2026)
+
+| скилл | папка | источник | коммит | лицензия |
+| --- | --- | --- | --- | --- |
+| blue-ocean-strategy | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/blue-ocean-strategy) | 436074a | MIT |
+| mom-test | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/mom-test) | 436074a | MIT |
+| hundred-million-offers | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/hundred-million-offers) | 436074a | MIT |
+| obviously-awesome | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/obviously-awesome) | 436074a | MIT |
+| crossing-the-chasm | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/crossing-the-chasm) | 436074a | MIT |
+| contagious | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/contagious) | 436074a | MIT |
+| made-to-stick | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/made-to-stick) | 436074a | MIT |
+| influence-psychology | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/influence-psychology) | 436074a | MIT |
+| monetizing-innovation | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/monetizing-innovation) | 436074a | MIT |
+| good-strategy-bad-strategy | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/good-strategy-bad-strategy) | 436074a | MIT |
+| lean-startup | skills-library/13-research-ideas | [wondelai/skills](https://github.com/wondelai/skills/tree/436074a/lean-startup) | 436074a | MIT |
+| brainstorm-ideas-new | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-discovery/skills/brainstorm-ideas-new) | 9af7bfd | MIT |
+| identify-assumptions-new | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-discovery/skills/identify-assumptions-new) | 9af7bfd | MIT |
+| prioritize-assumptions | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-discovery/skills/prioritize-assumptions) | 9af7bfd | MIT |
+| brainstorm-experiments-new | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-discovery/skills/brainstorm-experiments-new) | 9af7bfd | MIT |
+| opportunity-solution-tree | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-discovery/skills/opportunity-solution-tree) | 9af7bfd | MIT |
+| market-sizing | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-market-research/skills/market-sizing) | 9af7bfd | MIT |
+| market-segments | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-market-research/skills/market-segments) | 9af7bfd | MIT |
+| sentiment-analysis | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-market-research/skills/sentiment-analysis) | 9af7bfd | MIT |
+| beachhead-segment | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-go-to-market/skills/beachhead-segment) | 9af7bfd | MIT |
+| strategy-red-team | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-execution/skills/strategy-red-team) | 9af7bfd | MIT |
+| pre-mortem | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-execution/skills/pre-mortem) | 9af7bfd | MIT |
+| lean-canvas | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-strategy/skills/lean-canvas) | 9af7bfd | MIT |
+| business-model | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-strategy/skills/business-model) | 9af7bfd | MIT |
+| value-proposition | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-strategy/skills/value-proposition) | 9af7bfd | MIT |
+| porters-five-forces | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-strategy/skills/porters-five-forces) | 9af7bfd | MIT |
+| startup-canvas | skills-library/13-research-ideas | [phuryn/pm-skills](https://github.com/phuryn/pm-skills/tree/9af7bfd/pm-product-strategy/skills/startup-canvas) | 9af7bfd | MIT |
+| evaluating-startup-ideas | skills-library/13-research-ideas | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills/tree/13598cc/skills/evaluating-startup-ideas) | 13598cc | MIT |
+| idea-validation | skills-library/13-research-ideas | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills/tree/13598cc/skills/idea-validation) | 13598cc | MIT |
+| competitive-strategy | skills-library/13-research-ideas | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills/tree/13598cc/skills/competitive-strategy) | 13598cc | MIT |
+| ai-product-strategy | skills-library/13-research-ideas | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills/tree/13598cc/skills/ai-product-strategy) | 13598cc | MIT |
+| positioning | skills-library/13-research-ideas | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills/tree/13598cc/skills/positioning) | 13598cc | MIT |
+| defining-product-strategy | skills-library/13-research-ideas | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills/tree/13598cc/skills/defining-product-strategy) | 13598cc | MIT |
+| customer-research | skills-library/13-research-ideas | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/2bf95ed/skills/customer-research) | 2bf95ed | MIT |
+| marketing-ideas | skills-library/13-research-ideas | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/2bf95ed/skills/marketing-ideas) | 2bf95ed | MIT |
