@@ -3,13 +3,14 @@
 Собран 01.12.2026 по итогам исследования «Скиллы Claude для разработки и маркетинга». Облачная сессия Claude Code, открытая на этом репозитории, сама подхватывает всё ниже — в аккаунте ничего включать не нужно.
 
 ## Что работает всегда — `.claude/`
-**Скиллы (21):**
+**Скиллы (24):**
 - **процесс** (Superpowers): using-superpowers, brainstorming, writing-plans, executing-plans, subagent-driven-development, test-driven-development, systematic-debugging, verification-before-completion, requesting-code-review;
 - **дизайн и интерфейс:** frontend-design (единственный «вкус» дизайна), web-design-guidelines (главный аудит UI), apple-design и animation-performance (движение «как у Apple» без лагов);
 - **скорость и тесты:** react-best-practices (70 правил производительности React/Next.js), playwright-best-practices;
 - **база данных:** supabase-postgres-best-practices;
 - **трекинг:** analytics, attribution, conversion-tracking;
-- **деньги авторов:** affiliate-fraud-detection, affiliate-payout-audit.
+- **деньги авторов:** affiliate-fraud-detection, affiliate-payout-audit;
+- **маркетплейс и лиды** (найдены через find-skills): marketplace-liquidity-take-rates (баланс сторон и комиссия), lead-scoring (качество лидов), ad-attribution-gap (сверка цифр платформ с данными бренда).
 
 **Команды:** `/code-review` (ревью кода несколькими агентами, в отчёт попадают только находки с уверенностью ≥ 80) и `/review-pr` (глубокий разбор перед слиянием).
 
@@ -21,7 +22,7 @@
 - `.mcp.json` — браузер Playwright для ревьюеров и тестовых пользователей. Запускается через `npx`, нужен доступ к npm.
 - `.claude/settings.json` — выключает телеметрию сторонних инструментов.
 
-## Библиотека этапов — `skills-library/` (44 скилла)
+## Библиотека этапов — `skills-library/` (84 скилла)
 Сама не загружается. Нужный скилл переносим в `.claude/skills/`, после этапа убираем обратно:
 - `0-process` — разбор ревью, параллельные агенты, git worktrees, завершение ветки, написание скиллов, skill-creator;
 - `1-spec` — допрос плана (grill-me), UX-эвристики, ревью «как Стив Джобс», jobs-to-be-done;
@@ -32,7 +33,10 @@
 - `6-payouts` — структура комиссий, условия программы, защита от злоупотреблений, раскрытие рекламы;
 - `7-backend` — Supabase целиком;
 - `8-growth` — CRO, регистрация, онбординг, рефералы, инфлюенс-маркетинг, A/B, тексты, психология, SEO, цены;
-- `9-security` — sharp-edges (Trail of Bits) для аудита перед запуском.
+- `9-security` — sharp-edges (Trail of Bits) для аудита перед запуском;
+- `10-product` — PRD, North Star, метрики, персоны, путь клиента, петли роста, когорты, онбординг и активация, удержание, ICP, PMF, холодный старт маркетплейса, AI-native UX;
+- `11-traffic` — конверсии рекламных платформ, CAC/ROAS, сценарии UGC, брифы, аудит посадочных, аудитории, маршрутизация лидов, KPI выручки, уровни партнёров, рефералы, инфлюенс-брифы, экономика партнёров, атрибуция приложений, путь web → app, UGC-авторы;
+- `12-i18n` — i18n-expert (структура переводов, формы чисел, RTL).
 
 ## По желанию — плагины аккаунта
 - **Security Guidance** — постоянная проверка безопасности после каждого хода. В репозиторий не переносится: работает только как плагин, сам ставит Agent SDK и гоняет ревью на Opus (это стоит денег).
