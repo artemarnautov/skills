@@ -52,3 +52,29 @@
 | seo-audit | skills-library/8-growth | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/2bf95ed/skills/seo-audit) | 2bf95ed | MIT |
 | pricing | skills-library/8-growth | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/2bf95ed/skills/pricing) | 2bf95ed | MIT |
 | design-review (агент) | .claude/agents | [OneRedOak/claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows/tree/29a34c7/design-review) | 29a34c7 | MIT; изменено: только чтение, добавлены RTL, 375/768/1440, планка простоты |
+
+## Добавлено из плагинов (01.12.2026)
+
+| что | где лежит | репозиторий | коммит | лицензия |
+|---|---|---|---|---|
+| using-superpowers | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/using-superpowers) | 22f0b46 | MIT |
+| brainstorming | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/brainstorming) | 22f0b46 | MIT |
+| writing-plans | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/writing-plans) | 22f0b46 | MIT |
+| executing-plans | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/executing-plans) | 22f0b46 | MIT |
+| subagent-driven-development | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/subagent-driven-development) | 22f0b46 | MIT |
+| test-driven-development | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/test-driven-development) | 22f0b46 | MIT |
+| systematic-debugging | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/systematic-debugging) | 22f0b46 | MIT |
+| verification-before-completion | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/verification-before-completion) | 22f0b46 | MIT |
+| requesting-code-review | .claude/skills (всегда) | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/requesting-code-review) | 22f0b46 | MIT |
+| receiving-code-review | skills-library/0-process | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/receiving-code-review) | 22f0b46 | MIT |
+| dispatching-parallel-agents | skills-library/0-process | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/dispatching-parallel-agents) | 22f0b46 | MIT |
+| using-git-worktrees | skills-library/0-process | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/using-git-worktrees) | 22f0b46 | MIT |
+| finishing-a-development-branch | skills-library/0-process | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/finishing-a-development-branch) | 22f0b46 | MIT |
+| writing-skills | skills-library/0-process | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/writing-skills) | 22f0b46 | MIT |
+| diagnosing-superpowers | skills-library/0-process | [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b46/skills/diagnosing-superpowers) | 22f0b46 | MIT |
+| skill-creator | skills-library/0-process | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/plugins/skill-creator) | d9e78ca | Apache-2.0 (LICENSE.txt внутри) |
+| frontend-design | .claude/skills (всегда) | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/plugins/frontend-design) | d9e78ca | Apache-2.0 (LICENSE.txt внутри) |
+| /code-review (команда) | .claude/commands | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/plugins/code-review) | d9e78ca | Apache-2.0 |
+| /review-pr и 6 агентов ревью | .claude/commands, .claude/agents | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/plugins/pr-review-toolkit) | d9e78ca | Apache-2.0 |
+| Playwright MCP | .mcp.json | конфигурация как в [external_plugins/playwright](https://github.com/anthropics/claude-plugins-official/tree/d9e78ca/external_plugins/playwright) | d9e78ca | Apache-2.0 (@playwright/mcp — Microsoft) |
+| sharp-edges | skills-library/9-security | [trailofbits/skills](https://github.com/trailofbits/skills/tree/149d7b2/plugins/sharp-edges) | 149d7b2 | CC-BY-SA-4.0 (без изменений) |
